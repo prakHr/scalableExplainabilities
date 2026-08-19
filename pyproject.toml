@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scalableExplainabilities"
+version = "0.2.0"
+description = "My Python package related to scaling explainable ais"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Prakhar Gandhi", email = "gprakhar0@gmail.com"}
+]
+requires-python = ">=3.9"
+
+dependencies = [
+    "lime",
+    "mpire",
+    "scikit-learn==1.5.2",
+    "fancyimpute",
+]
+
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
